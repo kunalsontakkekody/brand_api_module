@@ -1,0 +1,1 @@
+enum ActiveChoice { active, inActive }
